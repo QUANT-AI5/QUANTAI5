@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "quantai5": {
+      "command": "${PLUGIN_ROOT}/runtime/uv.exe",
+      "args": [
+        "--no-config",
+        "--no-progress",
+        "tool",
+        "run",
+        "--python",
+        "cpython-3.12-windows-x86_64",
+        "--from",
+        "https://www.quantai5.com/mcp/quantai5_mcp-0.2.20-cp312-cp312-win_amd64.whl#sha256=76afbabd6c3fa33264ff1dc1a3b614ad59744378465b2289a7bb635ae6495f13",
+        "quantai5-mcp",
+        "--desktop"
+      ],
+      "cwd": "${PLUGIN_ROOT}",
+      "startup_timeout_sec": 300,
+      "tool_timeout_sec": 180
+    }
+  }
+}

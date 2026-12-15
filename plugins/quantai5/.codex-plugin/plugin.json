@@ -1,0 +1,29 @@
+{
+  "name": "quantai5",
+  "version": "0.2.20",
+  "description": "US financial research, dataset downloads and local backtesting for Windows.",
+  "author": {
+    "name": "QuantAI5",
+    "url": "https://www.quantai5.com"
+  },
+  "homepage": "https://www.quantai5.com/mcp/",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "onboardingSkill": "./skills/quantai5-setup/SKILL.md",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "QuantAI5 Financial",
+    "shortDescription": "Research US markets and backtest locally.",
+    "longDescription": "Download QuantAI5 datasets, analyze US equities and run desktop backtests.",
+    "developerName": "QuantAI5",
+    "category": "Finance",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.quantai5.com",
+    "defaultPrompt": [
+      "Set up QuantAI5 and sign in."
+    ]
+  }
+}
