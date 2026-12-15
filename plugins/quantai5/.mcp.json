@@ -10,7 +10,7 @@
         "--python",
         "cpython-3.12-windows-x86_64",
         "--from",
-        "${PLUGIN_ROOT}/runtime/quantai5_mcp-0.2.21-cp312-cp312-win_amd64.whl",
+        "${PLUGIN_ROOT}/runtime/quantai5_mcp-0.2.22-cp312-cp312-win_amd64.whl",
         "quantai5-mcp",
         "--desktop"
       ],

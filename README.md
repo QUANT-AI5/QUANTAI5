@@ -3,11 +3,12 @@
 1. Open **Plugins → Add marketplace** in ChatGPT Desktop on Windows x64.
 2. Enter this repository name or URL. Leave the Git ref and sparse paths empty.
 3. Open the QuantAI5 marketplace and install **QuantAI5 Financial**.
-4. Open `%LOCALAPPDATA%\QuantAI5\MCP\account.json` and fill in
-   `username` and `password` with your QuantAI5 website credentials.
-   The plugin creates this file when it starts.
-5. Return to your local ChatGPT conversation and use QuantAI5. The plugin
-   reads the file and signs in automatically. Signing out clears the fields.
+4. In a local conversation, choose a sign-in method.
+   - **Local account file.** Open `%LOCALAPPDATA%\QuantAI5\MCP\account.json`,
+     fill in `username` and `password`, and save. The plugin creates the file.
+   - **Website authorization.** Ask QuantAI5 to sign in on the website, then
+     open the returned link and confirm the code shown in ChatGPT.
+5. Return to ChatGPT and use QuantAI5. Ask to sign out when using a shared PC.
 
 The plugin bundles the compiled Windows wheel. It installs Python and the
 financial libraries as needed on first launch.
