@@ -1,6 +1,6 @@
 {
   "name": "quantai5",
-  "version": "0.2.22",
+  "version": "0.2.23",
   "description": "US financial research, dataset downloads and local backtesting for Windows.",
   "author": {
     "name": "QuantAI5",
@@ -23,7 +23,7 @@
     ],
     "websiteURL": "https://www.quantai5.com",
     "defaultPrompt": [
-      "Set up QuantAI5 and sign in."
+      "Use QuantAI5 to research US stocks."
     ]
   }
 }

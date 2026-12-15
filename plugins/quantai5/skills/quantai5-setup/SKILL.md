@@ -1,10 +1,13 @@
 ---
 name: quantai5-setup
-description: Sign in to QuantAI5 from the ChatGPT desktop plugin or check an existing sign-in.
+description: Use QuantAI5 in ChatGPT Desktop and authorize protected dataset downloads when needed.
 ---
 
-Use the QuantAI5 account status tool first. If sign-in is required, offer both
-methods unless the user has already chosen one.
+Use research tools, market data, and backtests without checking sign-in.
+Only downloading the five QuantAI5 Parquet datasets requires a website account.
+Use the account status tool when the user asks to sign in or a requested
+download requires authorization. Offer both methods unless the user has
+already chosen one.
 
 - Local account file. Show the returned account.json path. The user fills in
   username and password and saves the file.
