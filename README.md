@@ -16,3 +16,8 @@ The plugin bundles the compiled Windows wheel. It installs Python and the
 financial libraries as needed on first launch.
 Any registered account can download datasets. VIP status determines the data
 download source. Backtests and data files run locally.
+
+Ask for an ETF or stock backtest example to load a complete Python strategy.
+Examples cover FRED consumer sentiment, weekly ETF long/short positions, and a
+stock quality screen with filing-date cutoffs. Use `get_strategy_example` to
+read one example at a time.
