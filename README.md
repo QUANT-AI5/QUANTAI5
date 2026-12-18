@@ -1,5 +1,7 @@
 # QuantAI5 Financial for ChatGPT Desktop
 
+Version **0.2.27** for Windows x64
+
 1. Open **Plugins → Add marketplace** in ChatGPT Desktop on Windows x64.
 2. Enter this repository name or URL. Leave the Git ref and sparse paths empty.
 3. Open the QuantAI5 marketplace and install **QuantAI5 Financial**.
@@ -21,3 +23,17 @@ Ask for an ETF or stock backtest example to load a complete Python strategy.
 Examples cover FRED consumer sentiment, weekly ETF long/short positions, and a
 stock quality screen with filing-date cutoffs. Use `get_strategy_example` to
 read one example at a time.
+
+## Backtest checks in 0.2.27
+
+- For historical S&P 500 membership, pass `universe="sp500"` and
+  `dataset="usstockprice"` to `run_backtest`. Supply `sp500_history.parquet`
+  in the data folder. The five standard downloads include a snapshot only.
+  The engine checks the symbols you supply against membership on each signal date.
+- With volume data available, the default `volume_policy="strict"` rejects
+  fills with missing or nonpositive volume and trades that exceed recorded
+  daily volume. Use `"audit"` to diagnose issues. Check
+  `data_quality.volume_check` for coverage and violations. A price-only
+  file reports `not_supplied`.
+- When part of a buy-and-hold allocation cannot fill at the first open,
+  the engine retries only the outstanding orders.

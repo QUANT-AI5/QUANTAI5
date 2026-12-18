@@ -17,3 +17,9 @@ already chosen one.
 
 Keep passwords out of the chat. Check sign-in again once the user completes their
 chosen method and resume the requested task.
+
+For S&P 500 backtests, use universe=sp500 with the stock dataset and the
+user's dated sp500_history.parquet file. The five standard downloads include
+only a membership snapshot. If the dated file is missing, explain the gap.
+Keep volume_policy=strict for reported results. Flag missing volume coverage
+and reserve audit mode for diagnosing fills.
