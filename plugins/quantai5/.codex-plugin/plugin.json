@@ -1,7 +1,7 @@
 {
   "name": "quantai5",
-  "version": "0.2.27",
-  "description": "US financial research, dataset downloads and local backtesting for Windows.",
+  "version": "0.2.28",
+  "description": "US financial research, local backtests and VIP website strategies for Windows.",
   "author": {
     "name": "QuantAI5",
     "url": "https://www.quantai5.com"
@@ -14,7 +14,7 @@
   "interface": {
     "displayName": "QuantAI5 Financial",
     "shortDescription": "Research US markets and backtest locally.",
-    "longDescription": "Download QuantAI5 datasets, analyze US equities and run desktop backtests.",
+    "longDescription": "Analyze US equities, run local backtests, download datasets or read and export VIP website strategies.",
     "developerName": "QuantAI5",
     "category": "Finance",
     "capabilities": [
