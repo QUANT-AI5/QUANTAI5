@@ -18,6 +18,11 @@ Offer both methods unless the user has already chosen one.
 Keep passwords out of the chat. Check sign-in again once the user completes their
 chosen method and resume the requested task.
 
+Use download_strategy_database for the entire VIP strategy database. It
+downloads quantai5.sqlite directly from R2. Published strategy queries
+also fetch this file automatically on first use or update. If a download
+is running, poll get_strategy_database_status until ready or failed.
+When ready, repeat the pending lookup or export. Never share signed links.
 For published strategies, find the code or ID with list_website_strategies.
 Use get_website_strategy for overview, returns, holdings, changes, equity or
 trades. Follow next_page for more rows. Report the as-of date and identify

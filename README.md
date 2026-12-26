@@ -1,6 +1,6 @@
 # QuantAI5 Financial for ChatGPT Desktop
 
-Version **0.2.28** for Windows x64
+Version **0.2.29** for Windows x64
 
 1. Open **Plugins → Add marketplace** in ChatGPT Desktop on Windows x64.
 2. Enter this repository name or URL. Leave the Git ref and sparse paths empty.
@@ -24,7 +24,18 @@ Examples cover FRED consumer sentiment, weekly ETF long/short positions, and a
 stock quality screen with filing-date cutoffs. Use `get_strategy_example` to
 read one example at a time.
 
-## VIP website strategies in 0.2.28
+## VIP strategy database in 0.2.29
+
+The plugin downloads the complete `quantai5.sqlite` file directly from
+Cloudflare R2 the first time you use a strategy tool. Allow about 250 MiB
+for the current snapshot and space for a second copy during updates.
+It verifies the file before replacing the previous version and runs queries
+locally. The website checks VIP membership and the published version for
+each lookup. Downloaded files remain readable after sign-out. Keep them private.
+
+- `download_strategy_database` saves the database to the QuantAI5 data
+  folder and skips unchanged versions. Use `get_strategy_database_status`
+  to check progress. Once ready, repeat any pending lookup or export.
 
 - `list_website_strategies` finds published stock and ETF reports. Try asking
   for the ten monthly ETF strategies with the highest published Sharpe ratios.
@@ -35,7 +46,7 @@ read one example at a time.
   returns a file path, checksum and row counts.
 
 The [VIP API guide](https://www.quantai5.com/mcp/quantai5-user-guide.html#vip-strategies)
-explains access and fields. The website checks VIP access on every request.
+explains access and fields.
 These are historical simulations. Strategy source code is distributed separately.
 
 ## Backtest checks
